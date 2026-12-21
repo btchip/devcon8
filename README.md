@@ -1,6 +1,6 @@
 # Ethereum Cypherpunk Congress 3 Talks
 
-From Hardware Wallets to Open Digital Privacy Devices : [Slides](CC3_From_hardware_wallets_to_open_digital_devices.pdf)
+From Hardware Wallets to Open Digital Privacy Devices : [Video](https://www.youtube.com/watch?v=L5MY9yHY54I) | [Slides](CC3_From_hardware_wallets_to_open_digital_devices.pdf)
 
 # Devcon 8 Workshops
 
